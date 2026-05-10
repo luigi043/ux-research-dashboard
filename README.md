@@ -30,3 +30,43 @@ The first working demo should include:
 
 Build this slowly in small commits. Each commit should represent one clear step.
 
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Current Demo Features
+
+- Project overview with sessions, completion rate, and top pain point.
+- Session list with participant metadata.
+- Active session detail panel.
+- Responsive heatmap preview from sample click data.
+- Annotation timeline.
+- Mock AI insight summary with pain points and positive moments.
+
+## Architecture
+
+```text
+app/
+  layout.tsx              Root metadata and layout
+  page.tsx                Dashboard screen
+components/
+  Heatmap.tsx             Responsive heatmap demo component
+lib/
+  research-data.ts        Mock project, sessions, annotations, clicks, insights
+```
+
+## Later Integrations
+
+- Replace mock data with Supabase tables.
+- Add Supabase Storage for recordings.
+- Add real transcript summaries with an AI API.
+- Add PDF export for insight decks.
