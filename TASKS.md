@@ -25,18 +25,18 @@
 
 ## Dashboard UI
 
-- [ ] Build project overview metrics.
-- [ ] Build session list.
-- [ ] Build session detail panel.
-- [ ] Build annotation timeline.
-- [ ] Build insight cards.
+- [x] Build project overview metrics.
+- [x] Build session list.
+- [x] Build session detail panel.
+- [x] Build annotation timeline.
+- [x] Build insight cards.
 
 ## Heatmap Demo
 
-- [ ] Create heatmap component.
-- [ ] Render sample click points.
-- [ ] Add density colors.
-- [ ] Make heatmap responsive.
+- [x] Create heatmap component.
+- [x] Render sample click points.
+- [x] Add density colors.
+- [x] Make heatmap responsive.
 
 ## Polish
 
