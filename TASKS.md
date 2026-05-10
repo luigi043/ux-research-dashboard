@@ -17,11 +17,11 @@
 
 ## Mock Research Data
 
-- [ ] Add project data.
-- [ ] Add session data.
-- [ ] Add annotation data.
-- [ ] Add click event data for heatmap.
-- [ ] Add mocked insight summary data.
+- [x] Add project data.
+- [x] Add session data.
+- [x] Add annotation data.
+- [x] Add click event data for heatmap.
+- [x] Add mocked insight summary data.
 
 ## Dashboard UI
 
